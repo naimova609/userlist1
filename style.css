@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    padding: 80px;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+th,
+td {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+.btns {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+}
+
+.addbtn {
+    border: none;
+    background-color: #5E5ADB;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.addbtn:hover {
+    background-color: #4a4acb;
+}
+
+.delbtn,
+.editbtn,
+.infobtn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.delbtn:hover,
+.editbtn:hover,
+.infobtn:hover {
+    transform: scale(1.2);
+}
+
+.box0 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.box1 {
+    display: flex;
+    gap: 10px;
+}
+
+.box2 {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search {
+    border: none;
+    background: none;
+    outline: none;
+    padding: 5px;
+}
+
+select {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background: white;
+}
+
+.addform,
+.editform {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.addform input,
+.editform input,
+.addform select,
+.editform select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.addform button,
+.editform button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.savebtn,
+.updatebtn {
+    background-color: #5E5ADB;
+    color: white;
+}
+
+.cancelbtn,
+.cancelbtn1,
+.cancelbtn2 {
+    background-color: #ddd;
+}
+
+.ontrack {
+    color: green;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.atrisk {
+    color: red;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.btns button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s, color 0.2s;
+}
+.btns button svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.2s, fill 0.2s;
+}
+.delbtn svg {
+    fill: red;
+}
+
+.editbtn svg {
+    fill: gray;
+}
+
+.infobtn svg {
+    fill: blue;
+}
+.cancelbtn2 {
+    background-color: #5E5ADB;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+}
+.btns button:hover svg {
+    transform: scale(1.2);
+}
+.btns button {
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+}
+.btns button:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 20px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    max-width: 90vw;
+    background-color: #fff;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.addform input,
+.editform input,
+.infoform input,
+.addform select,
+.editform select,
+.infoform select {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+.addform button,
+.editform button {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.addform button+button,
+.editform button+button {
+    margin-left: 10px;
+}
+.addform,
+.editform {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.cancelbtn,
+.cancelbtn1 {
+    align-self: flex-end;
+}
